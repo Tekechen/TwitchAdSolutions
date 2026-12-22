@@ -1,10 +1,16 @@
-Project archived on 2026-03-05. I'm no longer interested in Twitch. So much garbage content. Every time I go on the site it's worse.
-
 # TwitchAdSolutions
 
-This repo aims to provide multiple solutions for blocking Twitch ads.
+## vaft 1080p
 
-**Don't combine Twitch specific ad blockers.**
+[Install the vaft userscript](https://raw.githubusercontent.com/Tekechen/TwitchAdSolutions/master/vaft/vaft.user.js) · [View the source](vaft/vaft.user.js)
+
+This fork updates the vaft userscript from [pixeltris/TwitchAdSolutions](https://github.com/pixeltris/TwitchAdSolutions), archived on 2026-03-05. The uBlock Origin script is unchanged.
+
+With a userscript manager installed, disable other Twitch ad blockers and open the install link. Confirm the installation and reload Twitch. Automatic updates are disabled. Use the same link to install a newer version.
+
+- The script prefers 1080p on live channels when available. You can change the quality in the player.
+- During ads it compares backup streams and shows the selected resolution in the upper left. If only a lower quality is available, it checks again in the background.
+- If playback repeatedly stalls with a nearly empty buffer, the script can return to automatic quality.
 
 ## Recommendations
 
@@ -29,8 +35,8 @@ Alternatively:
 
 **There are better / easier to use methods in the above recommendations.**
 
-- vaft - [userscript](https://github.com/pixeltris/TwitchAdSolutions/raw/master/vaft/vaft.user.js) / [ublock](https://raw.githubusercontent.com/pixeltris/TwitchAdSolutions/master/vaft/vaft-ublock-origin.js) / [ublock (permalink)](https://raw.githubusercontent.com/pixeltris/TwitchAdSolutions/f8f86706daf90daa534b26bce5b2f01238667d5f/vaft/vaft-ublock-origin.js)
-  - Attempts to get a clean stream as fast as it can
+- vaft - [1080p userscript](https://raw.githubusercontent.com/Tekechen/TwitchAdSolutions/master/vaft/vaft.user.js) / [ublock](https://raw.githubusercontent.com/pixeltris/TwitchAdSolutions/master/vaft/vaft-ublock-origin.js) / [ublock (permalink)](https://raw.githubusercontent.com/pixeltris/TwitchAdSolutions/f8f86706daf90daa534b26bce5b2f01238667d5f/vaft/vaft-ublock-origin.js)
+  - The userscript prefers a backup that matches the current resolution and frame rate.
   - If it fails to get a clean stream it removes ad segments (no playback until ad-free stream is found)
 - video-swap-new - [userscript](https://github.com/pixeltris/TwitchAdSolutions/raw/master/video-swap-new/video-swap-new.user.js) / [ublock](https://raw.githubusercontent.com/pixeltris/TwitchAdSolutions/master/video-swap-new/video-swap-new-ublock-origin.js) / [ublock (permalink)](https://raw.githubusercontent.com/pixeltris/TwitchAdSolutions/f8f86706daf90daa534b26bce5b2f01238667d5f/video-swap-new/video-swap-new-ublock-origin.js)
   - Attempts to get a clean stream
